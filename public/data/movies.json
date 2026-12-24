@@ -1,0 +1,12 @@
+[
+  { "id": "1", "title": "Inception", "genre": "Sci-Fi", "year": 2010, "watched": true, "rating": 8 },
+  { "id": "2", "title": "Parasite", "genre": "Drama", "year": 2019, "watched": false, "rating": 0 },
+  { "id": "3", "title": "Coco", "genre": "Animation", "year": 2017, "watched": false, "rating": 0 },
+  { "id": "4", "title": "The Dark Knight", "genre": "Action", "year": 2008, "watched": true, "rating": 8 },
+  { "id": "5", "title": "Get Out", "genre": "Horror", "year": 2017, "watched": false, "rating": 0 },
+  { "id": "6", "title": "La La Land", "genre": "Romance", "year": 2016, "watched": false, "rating": 0 },
+  { "id": "7", "title": "Arrival", "genre": "Sci-Fi", "year": 2016, "watched": true, "rating": 8 },
+  { "id": "8", "title": "Paddington 2", "genre": "Comedy", "year": 2017, "watched": false, "rating": 0 },
+  { "id": "9", "title": "Whiplash", "genre": "Drama", "year": 2014, "watched": false, "rating": 0 },
+  { "id": "10", "title": "Spirited Away", "genre": "Animation", "year": 2001, "watched": true, "rating": 8 }
+]
